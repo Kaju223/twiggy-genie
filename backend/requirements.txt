@@ -4,7 +4,6 @@ pydantic
 python-dotenv
 httpx
 google-genai
-
 bcrypt
-
 python-jose[cryptography]
+sqlalchemy
