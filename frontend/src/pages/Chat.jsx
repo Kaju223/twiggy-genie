@@ -17,7 +17,7 @@ import {
   MicOff,
 } from "lucide-react";
 
-const API_BASE = (import.meta.env?.VITE_API_URL || "http://127.0.0.1:8000").replace(/\/$/, "");
+const API_BASE = (import.meta.env?.VITE_API_URL || "http://[https://twiggy-genie-backend-024v.onrender.com](https://twiggy-genie-backend-024v.onrender.com)").replace(/\/$/, "");
 const CHAT_STORAGE_KEY = "twiggy_chat_messages";
 
 const getInitialUser = () => {
