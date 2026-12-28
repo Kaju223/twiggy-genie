@@ -59,7 +59,7 @@ export default function Register() {
 
     setLoading(true);
     try {
-      const res = await fetch("http://[https://twiggy-genie-backend-024v.onrender.com](https://twiggy-genie-backend-024v.onrender.com)/api/auth/signup", {
+      const res = await fetch("https://twiggy-genie-backend-024v.onrender.com/api/auth/signup", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
         body: JSON.stringify({

@@ -4,7 +4,7 @@ import { Eye, EyeOff, ArrowRight } from "lucide-react";
 
 const API_BASE = (
   import.meta.env?.VITE_API_BASE_URL ||
-  import.meta.env?.VITE_API_URL ||
+  import.meta.env?.VITE_API_BASE_URL ||
   "https://twiggy-genie-backend-024v.onrender.com"
 ).replace(/\/$/, "");
 

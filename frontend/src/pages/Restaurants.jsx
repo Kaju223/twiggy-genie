@@ -14,7 +14,7 @@ import {
 } from "lucide-react";
 
 const API_BASE =
-  import.meta?.env?.VITE_API_BASE_URL || "http://[https://twiggy-genie-backend-024v.onrender.com](https://twiggy-genie-backend-024v.onrender.com)";
+  import.meta?.env?.VITE_API_BASE_URL || "https://twiggy-genie-backend-024v.onrender.com";
 
 const ALL_FOOD_IMAGES = [
   "/biryani.png",

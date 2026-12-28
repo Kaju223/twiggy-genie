@@ -13,7 +13,7 @@ import {
   Printer,
 } from "lucide-react";
 
-const API_BASE = (import.meta.env?.VITE_API_URL || "http://[https://twiggy-genie-backend-024v.onrender.com](https://twiggy-genie-backend-024v.onrender.com)").replace(/\/$/, "");
+const API_BASE = (import.meta.env?.VITE_API_BASE_URL || "https://twiggy-genie-backend-024v.onrender.com").replace(/\/$/, "");
 
 const ORDER_STEPS = [
   "PLACED",
