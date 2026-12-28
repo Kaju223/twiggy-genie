@@ -2,7 +2,7 @@ import json
 import time
 from urllib import request, error
 
-BASE_URL = "http://127.0.0.1:8000"
+BASE_URL = "http://[https://twiggy-genie-backend-024v.onrender.com](https://twiggy-genie-backend-024v.onrender.com)"
 
 
 def post_json(path: str, payload: dict, token: str = None):

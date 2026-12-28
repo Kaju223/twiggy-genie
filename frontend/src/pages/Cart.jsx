@@ -18,7 +18,7 @@ import {
   Plus,
 } from "lucide-react";
 
-const API_BASE = "http://127.0.0.1:8000";
+const API_BASE = "http://[https://twiggy-genie-backend-024v.onrender.com](https://twiggy-genie-backend-024v.onrender.com)";
 
 const getInitialUser = () => {
   try {
